@@ -1,16 +1,19 @@
-## Hi there 👋
+👋 Hi, I'm **MFI MISHU**
 
-<!--
-**mishuislam0135-blip/mishuislam0135-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **AI Web & App Builder | 🤖 AI Agents | 🧩 WordPress | 🎨 Graphic & Visual Systems**  
+🌍 *Available for remote teams across the US, Europe & worldwide — shipping fast & learning continuously.*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **Working on:** AI-powered web apps, responsive landing pages & agentic workflows
+- 🌱 **Level & focus:** **Intermediate–Builder** (5+ yrs creative/web hands-on, 1.5+ yrs AI builds — clarity over buzzwords)
+- 🤝 **Open to:** Remote roles, contract builds & async product teams (post-study-break active return)
+- 🖼️ **Previews & links:** Live demos, UI cards & thumbnails *(add your URLs below)*
+- 💬 **Connect:** LinkedIn or GitHub Issues *(private email & no public phone/address)*
+
+| Showcase | Focus | Link |
+| :--- | :--- | :--- |
+| 🌐 AI Web & App | Responsive build & UX | `https://your-demo-link.example` |
+| 🤖 AI Agent | Workflow & automation | `https://your-agent-link.example` |
+| 🧩 WordPress | Custom business/storefront | `https://your-wp-link.example` |
+| 🎨 Visual Pack | Thumbnails & brand assets | `https://your-gallery-link.example` |
