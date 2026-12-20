@@ -1,6 +1,6 @@
 👋 Hi, I'm MFI MISHU
 
-🚀 **AI Web, App & Agent Builder | 🧩 WordPress | 🎨 Graphic & Visual Systems**  
+🚀 **AI Web, App & Agent Builder | 🧩 WordPress | 🎨 Graphic & Visual Systems** 
 🌐 **Remote-ready for US, Europe & global teams** — learning continuously while shipping real, conversion-focused work.
 
 - 🔹 **Working on:** AI-powered web apps, mobile app UI flows, AI agent workflows & responsive landing pages
