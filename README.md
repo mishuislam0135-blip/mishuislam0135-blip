@@ -11,7 +11,7 @@
 
 | Showcase | Focus | Link |
 | :--- | :--- | :--- |
-| 🌐 **Portfolio Hub** | Primary showcase, dark/light UI & demo index | `https://your-portfolio-main.example` |
+| 🌐 **Portfolio Hub** | Primary showcase, dark/light UI & demo index | `https://mishuislam0135-blip.github.io/portfolio/` |
 | 🗂️ **Portfolio Archive** | Secondary case-study hub & layout variants | `https://your-portfolio-alt.example` |
 | 🛍️ **E-Commerce Storefront** | Live pricing, cart drawer & checkout flow | `https://your-ecommerce-main.example` |
 | 💳 **E-Commerce Flow** | Multi-category catalog & mobile order UX | `https://your-ecommerce-alt.example` |
