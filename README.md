@@ -1,4 +1,4 @@
-### 👋 Hi, I'm MFI MISHU
+👋 Hi, I'm MFI MISHU
 
 🚀 **AI Web, App & Agent Builder | 🧩 WordPress | 🎨 Graphic & Visual Systems**  
 🌐 **Remote-ready for US, Europe & global teams** — learning continuously while shipping real, conversion-focused work.
