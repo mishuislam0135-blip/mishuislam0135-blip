@@ -1,19 +1,20 @@
-👋 Hi, I'm **MFI MISHU**
+### 👋 Hi, I'm MFI MISHU
 
-🚀 **AI Web & App Builder | 🤖 AI Agents | 🧩 WordPress | 🎨 Graphic & Visual Systems**  
-🌍 *Available for remote teams across the US, Europe & worldwide — shipping fast & learning continuously.*
+🚀 **AI Web, App & Agent Builder | 🧩 WordPress | 🎨 Graphic & Visual Systems**  
+🌐 **Remote-ready for US, Europe & global teams** — learning continuously while shipping real, conversion-focused work.
 
----
-
-- 🔭 **Working on:** AI-powered web apps, responsive landing pages & agentic workflows
-- 🌱 **Level & focus:** **Intermediate–Builder** (5+ yrs creative/web hands-on, 1.5+ yrs AI builds — clarity over buzzwords)
-- 🤝 **Open to:** Remote roles, contract builds & async product teams (post-study-break active return)
-- 🖼️ **Previews & links:** Live demos, UI cards & thumbnails *(add your URLs below)*
-- 💬 **Connect:** LinkedIn or GitHub Issues *(private email & no public phone/address)*
+- 🔹 **Working on:** AI-powered web apps, mobile app UI flows, AI agent workflows & responsive landing pages
+- 🔹 **Craft & stack:** Prompt-driven frontend builds (HTML, Tailwind, vanilla JS), WordPress customization, UI/UX layout craft & brand graphics
+- 🔹 **Track record:** 5+ yrs hands-on creative/web execution, 1.5+ yrs AI-assisted building — clear scope, honest static-demo notes & fast iteration
+- 🔹 **Learning & earning:** Active post-break return focused on async remote roles, client delivery & continuous skill compounding
+- 🔹 **Connect:** [LinkedIn](https://www.linkedin.com/in/m-islam-691a02456) · GitHub Issues · `mishuislam0135@gmail.com`
 
 | Showcase | Focus | Link |
 | :--- | :--- | :--- |
-| 🌐 AI Web & App | Responsive build & UX | `https://your-demo-link.example` |
-| 🤖 AI Agent | Workflow & automation | `https://your-agent-link.example` |
-| 🧩 WordPress | Custom business/storefront | `https://your-wp-link.example` |
-| 🎨 Visual Pack | Thumbnails & brand assets | `https://your-gallery-link.example` |
+| 🌐 **Portfolio Hub** | Primary showcase, dark/light UI & demo index | `https://your-portfolio-main.example` |
+| 🗂️ **Portfolio Archive** | Secondary case-study hub & layout variants | `https://your-portfolio-alt.example` |
+| 🛍️ **E-Commerce Storefront** | Live pricing, cart drawer & checkout flow | `https://your-ecommerce-main.example` |
+| 💳 **E-Commerce Flow** | Multi-category catalog & mobile order UX | `https://your-ecommerce-alt.example` |
+| 📱 **Mobile App UI** | Responsive app screens, states & flows | `https://your-mobile-app.example` |
+| 🍽️ **Restaurant Booking** | Digital menu, dietary filters & table modal | `https://your-restaurant-main.example` |
+| 🥗 **Restaurant Menu Flow** | Dish cards, cart sync & reservation UX | `https://your-restaurant-alt.example` |
