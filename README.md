@@ -12,7 +12,7 @@
 | Showcase | Focus | Link |
 | :--- | :--- | :--- |
 | 🌐 **Portfolio Hub** | Primary showcase, dark/light UI & demo index | [Live Demo](https://mishuislam0135-blip.github.io/portfolio/) |
-| 🗂️ **Portfolio Archive** | Secondary case-study hub & layout variants | [Open Hub](https://your-portfolio-alt.example) |
+| 🗂️ **Portfolio Archive** | Secondary case-study hub & layout variants | [Open Hub](https://mishuislam0135-blip.github.io/Work-Demo-/) |
 | 🛍️ **E-Commerce Storefront** | Live pricing, cart drawer & checkout flow | [Live Demo]( https://mishuislam0135-blip.github.io/ecommerce-storefront/) |
 | 💳 **E-Commerce Flow** | Multi-category catalog & mobile order UX | [View Repo](https://your-ecommerce-alt.example) |
 | 📱 **Mobile App UI** | Responsive app screens, states & flows | [Open Demo](https://your-mobile-app.example) |
