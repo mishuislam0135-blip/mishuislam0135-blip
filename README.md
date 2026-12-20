@@ -15,6 +15,6 @@
 | 🗂️ **Portfolio Archive** | Secondary case-study hub & layout variants | [Open Hub](https://mishuislam0135-blip.github.io/Work-Demo-/) |
 | 🛍️ **E-Commerce Storefront** | Live pricing, cart drawer & checkout flow | [Live Demo]( https://mishuislam0135-blip.github.io/ecommerce-storefront/) |
 | 💳 **E-Commerce Flow** | Multi-category catalog & mobile order UX | [View Repo](https://example017.blogspot.com/) |
-| 📱 **Mobile App UI** | Responsive app screens, states & flows | [Open Demo](https://your-mobile-app.example) |
+| 📱 **Mobile App UI** | Responsive app screens, states & flows | [Open Demo](https://mishuislam0135-blip.github.io/AI-app-making/) |
 | 🍽️ **Restaurant Booking** | Digital menu, dietary filters & table modal | [Live Demo](https://your-restaurant-main.example) |
 | 🥗 **Restaurant Menu Flow** | Dish cards, cart sync & reservation UX | [View Case Study](https://your-restaurant-alt.example) |
